@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#FAFAF8"/>
+  <text x="540" y="920" text-anchor="middle" font-family="Inter,-apple-system,Helvetica,Arial,sans-serif" font-size="64" letter-spacing="-1.5">
+    <tspan font-weight="700" fill="#1D1D1F">build</tspan><tspan font-weight="400" fill="#A8A8AD">with</tspan><tspan font-weight="700" fill="#E0561F">zehra</tspan>
+  </text>
+  <rect x="866" y="872" width="10" height="56" rx="3" fill="#E0561F">
+    <animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="540" y="1010" text-anchor="middle" font-family="Inter,-apple-system,Helvetica,Arial,sans-serif" font-size="34" font-weight="400" fill="#6E6E73">buildwithzehra.com</text>
+</svg>

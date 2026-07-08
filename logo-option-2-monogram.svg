@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 48" width="320" height="48" role="img" aria-label="bZ monogram with buildwithzehra wordmark">
+  <rect x="0" y="4" width="40" height="40" rx="11" fill="#0A84FF"/>
+  <text x="20" y="31" text-anchor="middle" font-family="Inter,-apple-system,Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">bZ</text>
+  <text x="52" y="32" font-family="Inter,-apple-system,Helvetica,Arial,sans-serif" font-size="21" letter-spacing="-0.4">
+    <tspan font-weight="600" fill="#1D1D1F">buildwith</tspan><tspan font-weight="600" fill="#0A84FF">zehra</tspan>
+  </text>
+</svg>
